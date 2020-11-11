@@ -1,0 +1,1 @@
+[User manual](https://github.com/Evan-Kreutzwiser/ICS4U-Settlers-Of-Catan/wiki/User-manual)
